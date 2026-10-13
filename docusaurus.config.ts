@@ -10,7 +10,7 @@ const baseUrl = process.env.DOCUSAURUS_BASE_URL || '/full-stack-pm/';
 
 const config: Config = {
   title: 'Full-Stack Product Manager',
-  tagline: 'Product judgement for an AI-augmented world',
+  tagline: 'Product judgement for an AI-powered world',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {

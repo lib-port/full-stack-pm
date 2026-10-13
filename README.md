@@ -56,6 +56,15 @@ npm start
 
 The development server previews the site at <http://localhost:3000/full-stack-pm/> and updates as you edit. Chapter order is defined in [sidebars.ts](sidebars.ts).
 
+With dependencies installed, run `./preview.sh` from the repository root for a
+live preview. Press Ctrl+C to stop it. The script accepts Docusaurus options
+such as `./preview.sh --port 3001` and `./preview.sh --no-open`.
+
+Check that `node --version` reports version 24 or later. Standalone pnpm does
+not install Node.js automatically. If you use standalone pnpm 12, run
+`pnpm setup`, open a new terminal, then run `pnpm runtime set node lts -g`.
+Install npm separately with `pnpm add -g npm` if needed.
+
 The site configuration, sidebar and React components are written in TypeScript. `npm run typecheck` checks them without emitting JavaScript.
 
 To build and preview the production site:

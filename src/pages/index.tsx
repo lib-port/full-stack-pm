@@ -90,7 +90,7 @@ function HomepageHeader(): ReactNode {
         <div className={styles.heroCopy}>
           <p className={styles.kicker}>Full-Stack Product Manager</p>
           <Heading as="h1">
-            Build better product judgement in an AI-augmented world.
+            Build better product judgement in an AI-powered world.
           </Heading>
           <p className={styles.lede}>
             A practical guide to connecting people, economics, markets,
@@ -286,7 +286,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       wrapperClassName={styles.landingPage}
-      title="Product judgement for an AI-augmented world"
+      title="Product judgement for an AI-powered world"
       description={`Read the complete Full-Stack Product Manager: ${chapterCount} chapters across ${parts.length} parts on people, economics, technology, AI and product judgement.`}>
       <main>
         <HomepageHeader />
