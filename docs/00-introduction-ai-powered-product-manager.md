@@ -1,4 +1,4 @@
-# Introduction: The AI-Augmented Product Manager
+# Introduction: The AI-Powered Product Manager
 
 ## An answer is now a starting point
 
