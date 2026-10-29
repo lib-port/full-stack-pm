@@ -40,7 +40,6 @@ const config: Config = {
         docs: {
           routeBasePath: '/',
           sidebarPath: './sidebars.ts',
-          editUrl: `${repositoryUrl}/tree/main/`,
         },
         blog: false,
         theme: {
